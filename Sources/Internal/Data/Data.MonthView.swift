@@ -22,6 +22,7 @@ extension [Data.MonthView] {
         createDatesRange()
             .map(createMonthDate)
             .map(createMonthViewData)
+            .reversed()
     }
 }
 private extension [Data.MonthView] {
@@ -93,3 +94,4 @@ private extension Data.MonthView {
 private extension Data.MonthView {
     static var weekdaysNumber: Int { MWeekday.allCases.count }
 }
+
